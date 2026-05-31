@@ -1,3 +1,4 @@
+// Use client turns nav-links into a client component
 "use client";
 
 import {
@@ -5,6 +6,7 @@ import {
   HomeIcon,
   DocumentDuplicateIcon,
 } from "@heroicons/react/24/outline";
+// Link allows you to do client side navigation with javascript
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import clsx from "clsx";
